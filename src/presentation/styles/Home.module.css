@@ -1,0 +1,347 @@
+/*Estilos personalizados*/
+
+/*Estilo para los botones tipo laser*/
+.laserButton {
+  position: relative !important;
+  padding: 15px 90px;
+  font-family: nunito,sans-serif;
+  font-size: 25px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #333;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.laserButton::before,
+.laserButton::after {
+  content: '';
+  position: absolute !important;
+  height: 2px;
+  width: 0;
+  background-color: #ffd05a;
+  transition: width 0.4s ease-in-out, left 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+  box-shadow: 0 0 8px rgba(255, 208, 90, 0.8), 0 0 12px rgba(255, 208, 90, 0.5);
+}
+
+.laserButton::before {
+  top: 0;
+  left: 50%;
+}
+
+.laserButton::after {
+  bottom: 0;
+  left: 50%;
+}
+
+.laserButton:hover::before,
+.laserButton:hover::after {
+  width: 100%;
+  left: 0;
+  box-shadow: 0 0 15px rgba(255, 208, 90, 1), 0 0 20px rgba(255, 208, 90, 0.8);
+}
+/*Estilo para los botones tipo láser*/
+
+.hoverUnderline:hover{
+  text-decoration: underline !important;
+}
+
+.linkStyle:hover{
+  border-bottom: 1px solid #ffd05a;
+}
+
+.activeButtonsNav:hover{
+  background-color: #4c4c4c !important;
+  color: #ffd05a;
+}
+
+.activeButtonsNav:active{
+  transform:scale(98%);
+}
+
+.hidden{
+  display: none;
+}
+
+.show{
+  display: flex;
+}
+
+.pointer{
+  cursor: pointer;
+}
+
+.pointer:active{
+  transform:scale(98%);
+}
+
+.centerText {
+  font-size: 20px; /* Tamaño base para pantallas pequeñas */
+
+  /*Pantallas pequeñas*/
+  @media (min-width: 500px){
+    font-size:30px
+  }
+
+  /* En pantallas medianas */
+  @media (min-width: 768px) {
+    font-size: 40px;
+  }
+
+  /* En pantallas grandes */
+  @media (min-width: 992px) {
+    font-size: 60px;
+  }
+
+  /*Pantallas muy grandes*/
+  @media (min-width: 3500px){
+    font-size:100px
+  }
+}
+
+.formW{
+  width:75% ;
+
+  @media (min-width:768px){
+    width:50%;
+  }
+}
+
+.aExpensesTripDetails{
+  width: 35%;
+}
+
+@media (max-width: 1199px) {
+  .expensesTripDetails {
+      flex-direction: column;
+  }
+
+  .aExpensesTripDetails {
+      width: 50%;
+  }
+}
+
+@media (max-width: 767px){
+  .aExpensesTripDetails{
+    width: 95%;
+  }
+}
+
+@media (max-width: 350px) {
+  .aExpensesTripDetails {
+      width: 118%;
+  }
+}
+
+.buttonsExpenseDetails{
+  padding: 1% 10%;
+  font-size: 100%;
+}
+
+.imgExpensesDetails{
+  width: 12%;
+}
+
+.textImgExpensesDetails{
+  font-size: 40px;
+}
+
+@media (max-width: 767px){
+  .buttonsExpensesDetails{
+    padding: 1% 5%;
+    font-size: 20px;
+  }
+
+  .imgExpensesDetails{
+    width: 20%;
+  }
+
+  .textImgExpensesDetails{
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 2300px){
+  .imgExpensesDetails{
+    width: 5%;
+  }
+}
+
+.iconsButtonsNavTripList{
+  width: 30px;
+}
+
+.iconsTravelsTripList{
+  width: 50px;
+  min-width: 50px;
+}
+
+.textTravelsTripListResponsive{
+  font-size: 18px;
+}
+
+.textCodeResponsive{
+  font-size: 12px;
+}
+
+.tripsResponsive{
+  display: flex;
+  flex-direction: column;
+  padding: 5px 45px;
+  gap: 10px;
+}
+
+.tripsResponsive:hover{
+  color: #ffd05a;
+}
+
+.tripsResponsive div{
+  margin-left:0 !important;
+}
+
+.trashCan {
+  height: 20px !important;
+  transition: transform 200ms ease-in-out, stroke 200ms ease-in-out;
+}
+
+.trashCan:hover {
+  stroke: #ff3d3d;
+  transform: scale(1.2);
+}
+
+.leftArrow{
+  width: 10%;
+  height: 10%;
+  left: 10%;
+  top: 4%;
+}
+
+/*Responsive para pequeñas*/
+@media (min-width: 375px) {
+  .tripsResponsive{
+    flex-direction: row;
+    width: 80%;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 15px;
+  }
+
+  .textCodeResponsive{
+    margin-left: auto !important;
+  }
+}
+
+/*Responsive para móviles*/
+@media (min-width: 480px){
+  .leftArrow{
+    width: 10%;
+    height: 10%;
+    left: 10%;
+    top: 5%;
+  }
+}
+
+/*Responsive para tablets*/
+@media (min-width: 768px){
+  .messages{
+    right: 29.5% !important;
+    width: 30% !important;
+  }
+
+  .logoFooter{
+    width: 15%;
+  }
+
+  .fontFooter{
+    font-size: 1.5rem !important;
+  }
+
+  .cFooter{
+    width: 40px;
+    height: 40px;
+    position: relative;
+    top: -1px;
+  }
+
+  .circleFooter{
+    width:25px !important;
+    height:25px !important;
+    left: 2% !important;
+  }
+
+  .textCodeResponsive{
+    font-size: 18px;
+  }
+
+  .trashCan{
+    height: 30px !important;
+  }
+
+  .leftArrow{
+    width: 8%;
+    height: 8%;
+    left: 6%;
+    top: 8%;
+  }
+
+  /*Revisar*/
+  .textButtonsNavResponsive{
+    font-size: 25px !important;
+  }
+
+  .iconsButtonsNavTripList{
+    width: 80px
+  }
+
+  .iconsTravelsTripList{
+    width: 70px;
+  }
+
+  .textTravelsTripListResponsive{
+    font-size: 25px;
+  }
+
+  .textButtonsNavResponsive{
+    font-size: 35px !important;
+  }
+
+  .iconsTravelsTripList{
+    width: 80px;
+  }
+
+  .textTravelsTripListResponsive{
+    font-size: 35px
+  }
+  /*Revisar*/
+}
+
+/*Responsive para pc*/
+@media (min-width: 1024px){
+
+  .logoFooter{
+    width: 8% !important;
+  }
+
+  .circleFooter{
+    top: 14.5% !important;
+  }
+
+  .textCodeResponsive{
+    font-size: 22px;
+  }
+
+  .trashCan{
+    height: 40px !important;
+    width: 35px !important;
+  }
+
+  .leftArrow{
+    width: 10%;
+    height: 10%;
+    left: 6%;
+    top: 8%;
+  }
+
+}
